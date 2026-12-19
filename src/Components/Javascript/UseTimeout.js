@@ -54,3 +54,4 @@ const useDelayNextChildren = (children, delay) => {
   
     return finalChildren || children || null;
   };
+export { useTimeout as useTimeOut, useDelayNextChildren };

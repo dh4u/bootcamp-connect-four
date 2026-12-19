@@ -41,10 +41,15 @@ Open command prompt / terminal for the project folder and then you can run:
 
 This will install the node dependencies.
 
-#### `npm start`
+#### `npm run dev`
 
-Runs the app in the development mode.<br>
+Runs the Vite development server.<br>
 Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+
+### Production
+
+Run `npm run build` followed by `npm start` to serve the built app.
+The production server listens on `0.0.0.0` and uses the `PORT` environment variable, defaulting to 3000.
 
 ### How to play:
 
@@ -65,3 +70,8 @@ Hope that helps!
 
 ***
 ###### This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Browser tests
+
+Use Node 22 and run `npm ci`, then `npx playwright install chromium` and `npm run test:e2e`.
+The tests build the production app and exercise it in Chromium.
+Set `PLAYWRIGHT_CHROME_PATH` to use an existing Chrome executable.
