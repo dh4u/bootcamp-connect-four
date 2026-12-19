@@ -41,10 +41,15 @@ Open command prompt / terminal for the project folder and then you can run:
 
 This will install the node dependencies.
 
-#### `npm start`
+#### `npm run dev`
 
-Runs the app in the development mode.<br>
+Runs the Vite development server.<br>
 Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+
+### Production
+
+Run `npm run build` followed by `npm start` to serve the built app.
+The production server listens on `0.0.0.0` and uses the `PORT` environment variable, defaulting to 3000.
 
 ### How to play:
 
